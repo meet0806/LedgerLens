@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LedgerLens · Invoice review</title>
+<link rel="stylesheet" href="/static/style.css"><script defer src="/static/ui.js"></script>
+</head><body>
+<header><div class="wrap bar">
+<div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+<rect width="32" height="32" rx="9" fill="#0c7367"/><path d="M8 8h16M8 14h11M8 20h5m3 1 3 3 6-8" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+LedgerLens</div><span class="divider">Finance operations</span><span class="tag">Synthetic data</span>
+</div></header>
+<main class="wrap">
+<div class="heading"><div><h1>Invoice review</h1><p>Three-way matching across invoices, purchase orders and goods receipts.</p></div>
+<a class="btn" href="/api/report.csv" download><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Export CSV</a></div>
+<section id="stats" aria-label="Batch summary"></section>
+<div class="grid">
+<section class="panel queue"><div class="qtop"><h2>Exceptions</h2><select id="filter" aria-label="Filter review status"><option>All</option><option>Open</option><option>Reviewed</option></select></div>
+<div id="list">Loading invoices…</div></section>
+<section class="panel" id="detail" aria-label="Invoice details"></section>
+</div>
+<footer>Local demo · Review decisions stay on this device. No payments or messages are sent. <a href="/docs">API docs</a></footer>
+</main></body></html>

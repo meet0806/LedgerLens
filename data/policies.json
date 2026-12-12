@@ -1,0 +1,8 @@
+[
+  {"id":"AP-01","title":"Duplicate invoice","owner":"Accounts payable","text":"When a vendor repeats an invoice number, hold the later submission. Ask Accounts payable to compare the earlier entry and payment history before clearing the duplicate."},
+  {"id":"AP-02","title":"Missing purchase order","owner":"Procurement","text":"If a purchase order cannot be located or its vendor does not match, hold the invoice. Request a valid purchase order and supplier confirmation from Procurement."},
+  {"id":"AP-03","title":"Ordered quantity exceeded","owner":"Procurement","text":"If the billed quantity exceeds the ordered quantity, hold the invoice. Ask Procurement for an authorized order amendment or a corrected invoice."},
+  {"id":"AP-04","title":"Receipt shortfall","owner":"Receiving","text":"When billed units exceed received units within the ordered quantity, hold the invoice. Ask Receiving to confirm delivery and post the missing goods receipt or report the shortage."},
+  {"id":"AP-05","title":"Unit price variance","owner":"Purchasing","text":"If the invoiced unit price exceeds the approved order price, hold the invoice. Ask Purchasing to verify the agreed rate and request a price correction or approved amendment."},
+  {"id":"AP-06","title":"Payment terms","owner":"Treasury","text":"Check the negotiated due date before scheduling a payment. Send questions about early payment discounts to Treasury."}
+]
